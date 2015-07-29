@@ -1,0 +1,8 @@
+Open ports
+----------
+
+TCP ports: 14351 - 14448 and 27000-28370 need to be open for communication with the server and worker nodes. 
+
+This will potentially need to happen in a number of places. Please read carefully.
+
+The computer on which your local MatLab instance is running might have a firewall built in and turned on. If this is the case, the ports will need to be opened on the machine.  
