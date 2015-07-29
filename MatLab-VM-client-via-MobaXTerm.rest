@@ -1,0 +1,2 @@
+MobaXTerm does both ssh and X11 in the same window. `Download from the MobaXTerm website <http://mobaxterm.mobatek.net/download-home-edition.html>`_
+  
