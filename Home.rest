@@ -3,5 +3,8 @@ Quick start links:
     * `How to configure MatLab to use the University of Melbourne's MDCS <https://github.com/resbaz/mdcs-setup/wiki/How-to-set-MatLab-up-for-using-MDCS>`_
     * `How to use MDCS in MatLab <https://github.com/resbaz/mdcs-setup/wiki/Start-using-MDCS>`_
 
-`How to request and set up a MatLab VM if you are having network issues <>`_
+`What network configurations do I need? <https://github.com/resbaz/mdcs-setup/wiki/MDCS-Network-requirements>`_ 
+
+`How to request and set up a MatLab VM if you are having network issues <>`_ 
+
 `How to use MatLab on a VM <>`_
