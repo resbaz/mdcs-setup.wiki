@@ -41,9 +41,9 @@ Here are the `Microsoft firewall instructions <http://windows.Microsoft.com/en-a
 OSX
 ---
 
- OSX has two firewalls (!), an application and a network firewall. They are often turned off by default. If they are on, here is how to use the `Application firewall <https://support.apple.com/en-au/HT20164>`_
+OSX has two firewalls (!), an application and a network firewall. They are often turned off by default. If they are on, here is how to use the `Application firewall <https://support.apple.com/en-au/HT20164>`_
  
- If you still can't get a connection, `use ipfw on the command line <http://apple.stackexchange.com/questions/142778/how-to-open-a-specific-port-in-firewall-os-x-10-9-4>`_ or try using the `WaterRoof GUI <http://www.hanynet.com/waterroof/>`_
+If you still can't get a connection, `use ipfw on the command line <http://apple.stackexchange.com/questions/142778/how-to-open-a-specific-port-in-firewall-os-x-10-9-4>`_ or try using the `WaterRoof GUI <http://www.hanynet.com/waterroof/>`_
  
 -----
 Linux
