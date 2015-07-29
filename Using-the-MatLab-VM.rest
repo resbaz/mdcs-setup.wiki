@@ -1,0 +1,24 @@
+Connecting to the VM, first time login, running MatLab
+-------------------------------------------------------
+
+**Audience:** User
+
+**Duration:** First time, 15 mins, every other time, ~1 min.
+
+Connecting to the VM
+--------------------
+
+When connecting to the VM via Secure Shell (ssh), all VMs come with a default user called ubuntu, which will be associated with your key.
+
+Further, because we are running MatLab through the shell, we need to pass the -X flag during login so that the MatLab "window" is passed across the connection:
+
+ssh -X ubuntu@ip.ad.dre.ss
+
+eg
+
+ssh -X ubuntu@115.146.85.71
+
+That works fine in linux. If you are on Mac, you can also do the same through the terminal.
+
+If you are on Windows, you will need to use one of two setups, either `Putty/Xming <>`_
+or `MobaXterm Home Edition <>`_, both of which are free. 
