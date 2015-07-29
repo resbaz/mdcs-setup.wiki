@@ -1,4 +1,18 @@
-0. Download `this MatLab cluster settings file <https://raw.githubusercontent.com/resbaz/mdcs-setup/master/MJSProfile1.settings>`_ (right click, save as).
+Hosts File
+----------
+
+MatLab communicates using hostname, so you will need to `edit your hosts file <http://www.rackspace.com/knowledge_center/article/how-do-i-modify-my-hosts-file>`_
+
+Please add the line:
+
+    45.113.232.171  mdcs-head
+
+Remember to back up your original hosts file. It shouldn't be necessary, but we are careful systems administrators and we always recommend backing up system configuration files before changing them.
+
+MatLab Cluster settings
+-----------------------
+
+Download `this MatLab cluster settings file <https://raw.githubusercontent.com/resbaz/mdcs-setup/master/MJSProfile1.settings>`_ (right click, save as).
 
 On the HOME tab, locate the Parallel drop down menu.
 
@@ -7,3 +21,18 @@ On the HOME tab, locate the Parallel drop down menu.
 Select "Manage Cluster Profiles".
 
 .. image:: https://raw.githubusercontent.com/resbaz/mdcs-setup/master/imgs/matlab_prefs_menu.png
+
+A "Cluster Profile Manager" window will pop up - choose Import and then the file downloaded above. 
+
+Hit the "Set as Default" button - when we run parallel jobs, we always want to use the cluster.
+
+Now you should be able to "Validate" successfully.
+
+MatLab Parallel Preferences
+----------------------------
+
+Finally, from the Parallel menu, select "Parallel preferences", and change the number of workers to as many as needed. 
+
+.. image:: https://raw.githubusercontent.com/resbaz/mdcs-setup/master/imgs/matlab_parallel_prefs.png
+
+From here you are ready to `start using the MDCS <>`_
