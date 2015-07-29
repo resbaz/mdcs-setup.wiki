@@ -7,7 +7,8 @@ Requirements and steps to gaining access are split into two parts.
 Software requirements
 =====================
 
-**MatLab version 2015a** 
+**MatLab version 2015a**
+
 Available for free online. `All University of Melbourne staff, students and researchers have access to a free license <https://its.unimelb.edu.au/help/software/software/licences/matlab>`_. 
  
 * You can have more than one version of MatLab installed at any time (ie, both 2014b and 2015a).
