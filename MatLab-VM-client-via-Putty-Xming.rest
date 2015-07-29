@@ -1,0 +1,31 @@
+Putty is used for ssh, Xming is for what is called "windowing" or X11. Both of these functions are needed. `Instructions to get and install both packages <https://wiki.utdallas.edu/wiki/display/FAQ/X11+Forwarding+using+Xming+and+PuTTY>`_.
+
+We will also need to install `PuttyGEN <http://the.earth.li/~sgtatham/putty/latest/x86/puttygen.exe>`_ because Putty uses public/private keys differently. 
+
+.. image:: https://raw.githubusercontent.com/resbaz/mdcs-setup/master/imgs/ppk_0.png
+
+"Load" an existing key and point it to the PEM file we downloaded in step 5 above.
+
+.. image:: https://raw.githubusercontent.com/resbaz/mdcs-setup/master/imgs/ppk.png
+
+Then "Save private key" somewhere safe.
+
+When Putty starts it will look like this
+
+.. image:: https://raw.githubusercontent.com/resbaz/mdcs-setup/master/imgs/putty_1.png
+
+You are in the "Session" tab in the right hand menu. Fill out your login details in the "Hostname or IP address" field, including your user name. Then go to the SSH tab in the right hand menu.
+
+.. image:: https://raw.githubusercontent.com/resbaz/mdcs-setup/master/imgs/putty_3.png
+
+Now highlight the X11 tab in the right menu, tick the box titled "Enable X11 forwarding" and in the X display location add "localhost:0".
+
+Then click Auth in the right hand menu, and navigate your way to the PPK file you created in PuttyGEN.
+
+.. image:: https://raw.githubusercontent.com/resbaz/mdcs-setup/master/imgs/putty_2.png
+
+If you now go back to the Session tab, enter a sensible name into the "Saved Sessions" field and press save, you will have all those settings preserved for the next time you open putty. To start the connection now, use the "Open" button at the bottom. To start the same connection next time, select your saved session, select "Load", then select "Open".
+
+.. image:: https://raw.githubusercontent.com/resbaz/mdcs-setup/master/imgs/putty_4.png
+
+Finally, the first time you connect to the server from a new computer, you will be asked to confirm the fingerprint - select yes and you should be logged into the black command line screen.
