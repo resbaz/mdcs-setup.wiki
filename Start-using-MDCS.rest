@@ -1,4 +1,4 @@
-Presuming `the requirements have been met <https://github.com/resbaz/mdcs-setup/wiki/MatLab-Distributed-Computing-Server-HowTos#requirements>`_, `MatLab has been configured <https://github.com/resbaz/mdcs-setup/wiki/How-to-set-MatLab-up-for-using-MDCS>`_, your file is open, and contains some parfor loops, there are two ways of starting the cluster service:
+Presuming `the requirements have been met <https://github.com/resbaz/mdcs-setup/wiki/MatLab-Distributed-Computing-Server-HowTos#requirements>`_, `MatLab has been configured <https://github.com/resbaz/mdcs-setup/wiki/How-to-set-MatLab-up-for-using-MDCS>`_, your file is open, and `contains some parfor loops <http://au.mathworks.com/help/distcomp/introduction-to-parfor.html>`_, there are two ways of starting the cluster service:
 
 1. In the bottom left corner, you will see five grey vertical bars with an arrow next to them and the word "Ready". 
 
@@ -10,3 +10,4 @@ After some churning/thinking, it will show you that you have successfully connec
 
 .. image:: https://raw.githubusercontent.com/resbaz/mdcs-setup/master/imgs/matlab_start_cluster_3.png
 
+2. The other way is to just run your program - if it contains a parfor loop, it will automatically send the file to the default cluster (you did make the UniMelb MDCS the default didn't you?).
