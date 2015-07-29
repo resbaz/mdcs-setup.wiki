@@ -22,7 +22,7 @@ Software requirements
 Available for free online. `All University of Melbourne staff, students and researchers have access to a free license <https://its.unimelb.edu.au/help/software/software/licences/matlab>`_. 
  
 * You can have more than one version of MatLab installed at any time (ie, both 2014b and 2015a).
-* The University's license allows you to have up to four "instances" - so you can have 2 on your local machine and one in your office and one in the cloud for instance.    
+* The University's license allows you to have up to four "instances" - so you can have 2 on your local machine and one in your office and one in the cloud for example.    
 * if you max out your four licenses, you will need to "deactivate" one of your licenses through the MatLab "My Account" site.
     
 Network requirements
