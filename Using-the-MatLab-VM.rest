@@ -30,7 +30,7 @@ First time login
 
 The first time you login, you will need to activate the MatLab installed. To do this, run ::
 
-    $sudo matlab
+    $ sudo matlab
 
 When this processed has been completed, MatLab will stop. You will need to run MatLab again to get it running.
 
@@ -40,6 +40,6 @@ Running MatLab
 
 Just type ::
 
-    $matlab
+    $ matlab
 
 and it will start. Note that this version of MatLab should already be configured with the cluster as the default.
