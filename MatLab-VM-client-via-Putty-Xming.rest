@@ -1,6 +1,6 @@
 Putty is used for ssh, Xming is for what is called "windowing" or X11. Both of these functions are needed. `Instructions to get and install both packages <https://wiki.utdallas.edu/wiki/display/FAQ/X11+Forwarding+using+Xming+and+PuTTY>`_.
 
-We will also need to install `PuttyGEN <http://the.earth.li/~sgtatham/putty/latest/x86/puttygen.exe>`_ because Putty uses public/private keys differently. 
+We will also need to use `PuttyGEN <http://the.earth.li/~sgtatham/putty/latest/x86/puttygen.exe>`_ because Putty uses public/private keys differently. (**note**: both putty and puttygen are downloaded as .exes - they don't need traditional installation, they will run from where ever you put them)
 
 .. image:: https://raw.githubusercontent.com/resbaz/mdcs-setup/master/imgs/ppk_0.png
 
