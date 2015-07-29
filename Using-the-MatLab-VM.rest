@@ -5,6 +5,7 @@ Connecting to the VM, first time login, running MatLab
 
 **Duration:** First time, 15 mins, every other time, ~1 min.
 
+--------------------
 Connecting to the VM
 --------------------
 
@@ -22,3 +23,23 @@ That works fine in linux. If you are on Mac, you can also do the same through th
 
 If you are on Windows, you will need to use one of two setups, either `Putty/Xming <https://github.com/resbaz/mdcs-setup/wiki/MatLab-VM-client-via-Putty-Xming>`_
 or `MobaXterm Home Edition <https://github.com/resbaz/mdcs-setup/wiki/MatLab-VM-client-via-MobaXTerm>`_, both of which are free. (*MobaXTerm is the simpler and quicker of the two*)
+
+----------------
+First time login
+----------------
+
+The first time you login, you will need to activate the MatLab installed. To do this, run ::
+
+    $sudo matlab
+
+When this processed has been completed, MatLab will stop. You will need to run MatLab again to get it running.
+
+--------------
+Running MatLab
+--------------
+
+Just type ::
+
+    $matlab
+
+and it will start. Note that this version of MatLab should already be configured with the cluster as the default.
