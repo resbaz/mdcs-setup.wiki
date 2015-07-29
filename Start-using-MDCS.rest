@@ -1,0 +1,4 @@
+Presuming your file is open, and contains some parfor loops
+There are 
+
+https://github.com/resbaz/mdcs-setup/wiki/How-to-set-MatLab-up-for-using-MDCS
