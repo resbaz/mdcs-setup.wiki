@@ -33,4 +33,4 @@ Requesting, building and managing a virtually hosted MatLab instance
 
 12. Availability Zone, choose Melbourne for best speeds - the MDCS is built explicitly on UMelb hardware for licensing reasons. You can leave this as default, your VM will be built where ever is free - from sunny QLD to <mumble> Tasmania.
 
-13. After 2-5 mins you will get an IP address. Then you can ssh in and `get started <>`_.
+13. After 2-5 mins you will get an IP address. Then you can ssh in and `get started <https://github.com/resbaz/mdcs-setup/wiki/Using-the-MatLab-VM>`_.
