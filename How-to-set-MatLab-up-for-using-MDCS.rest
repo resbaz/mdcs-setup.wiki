@@ -2,8 +2,8 @@
 
 On the HOME tab, locate the Parallel drop down menu.
 
-.. image::https://raw.githubusercontent.com/resbaz/mdcs-setup/master/imgs/matlab_parallel.png
+.. image:: https://raw.githubusercontent.com/resbaz/mdcs-setup/master/imgs/matlab_parallel.png
 
 Select "Manage Cluster Profiles".
 
-.. image::https://raw.githubusercontent.com/resbaz/mdcs-setup/master/imgs/matlab_prefs_menu.png
+.. image:: https://raw.githubusercontent.com/resbaz/mdcs-setup/master/imgs/matlab_prefs_menu.png
