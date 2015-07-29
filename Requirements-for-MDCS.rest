@@ -1,9 +1,7 @@
-Requirements and steps to gaining access are split into three parts.
+Requirements and steps to gaining access are split into two parts.
 
 * The first, software, need only be done once. 
 * The second, network requirements will need to be addressed at each place you wish to use MDCS (home, on campus office, off campus office, other). Depending on your needs, this will most likely only happen once per location. 
-* The instructions are what you need to do each time you use MatLab.
-
 
 Software requirements
 ---------------------
@@ -30,9 +28,4 @@ MDCS requires clients have certain ports open for communication with the cluster
 Instructions for use in MatLab
 ------------------------------
 
-Once you have the correct software, and the appropriate network conditions met, you can `set up MatLab to use the MDCS via these instructions <https://github.com/resbaz/mdcs-setup/wiki/How-to-set-MatLab-up-for-using-MDCS>`_. 
-
-Start using MDCS
-----------------
-
-If you have ticked all those boxes, here's `how to use MDCS in MatLab <https://github.com/resbaz/mdcs-setup/wiki/Start-using-MDCS>`_.
+Once you have the correct software, and the appropriate network conditions met, you can `configure MatLab to use the MDCS via these instructions <https://github.com/resbaz/mdcs-setup/wiki/How-to-set-MatLab-up-for-using-MDCS>`_. 
