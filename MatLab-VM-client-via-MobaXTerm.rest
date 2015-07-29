@@ -6,5 +6,9 @@ When MobaXTerm starts, hit the Session button in the top right corner
 
 In the window that pops up, choose the "Advanced SSH settings" tab.
 
-Confirm that X11 is checked, and check the "Use Private Key" field. Navigate to your private key (the .pem file we created and downloaded on `step 5 of <https://github.com/resbaz/mdcs-setup/wiki/MatLab-client-VMs-in-Nectar-%28%22the-cloud%22%29>`_ 
+Confirm that X11 is checked, and check the "Use Private Key" field. Navigate to your private key (the .pem file we created and downloaded on `step 5 of MatLab client VMs in Nectar ("the cloud")<https://github.com/resbaz/mdcs-setup/wiki/MatLab-client-VMs-in-Nectar-%28%22the-cloud%22%29>`_.
+
+When you press OK the information will be saved. You will always be able to access your VM from the saved session listed in the left hand column. 
+
+Now you can `start using MatLab <https://github.com/resbaz/mdcs-setup/wiki/Using-the-MatLab-VM#first-time-login>`_.
   
