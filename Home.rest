@@ -5,6 +5,6 @@ Quick start links:
 
 `What network configurations do I need? <https://github.com/resbaz/mdcs-setup/wiki/MDCS-Network-requirements>`_ 
 
-`How to request and set up a MatLab VM if you are having network issues <>`_ 
+`How to request and set up a MatLab VM if you are having network issues <https://github.com/resbaz/mdcs-setup/wiki/MatLab-client-VMs-in-Nectar-%28%22the-cloud%22%29>`_ 
 
-`How to use MatLab on a VM <>`_
+`How to use MatLab on a VM <https://github.com/resbaz/mdcs-setup/wiki/Using-the-MatLab-VM>`_
