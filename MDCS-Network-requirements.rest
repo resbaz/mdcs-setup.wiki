@@ -1,8 +1,46 @@
 Open ports
 ----------
 
-TCP ports: 14351 - 14448 and 27000-28370 need to be open for communication with the server and worker nodes. 
+TCP ports: **14351** - **14448** and **27000** - **29150** need to be open for communication with the server and worker nodes. 
 
 This will potentially need to happen in a number of places. Please read carefully.
 
-The computer on which your local MatLab instance is running might have a firewall built in and turned on. If this is the case, the ports will need to be opened on the machine.  
+Local Firewalls
+===============
+
+The OS on computer on which your local MatLab instance is running might have a firewall built in and turned on. If this is the case, the ports will need to be opened on the machine.
+
+-------
+Windows
+-------
+
+Here are the `Microsoft firewall instructions <http://windows.Microsoft.com/en-au/windows/open-port-windows-firewall#1TC=windows-7
+>`_, here are a `gaming companies instructions <http://help.ea.com/en/article/opening-tcp-or-udp-ports-for-connection-issues>`_.
+
+---
+OSX
+---
+
+ OSX has two firewalls (!), an application and a network firewall. They are often turned off by default. If they are on, here is how to use the `Application firewall <https://support.apple.com/en-au/HT20164>`_
+ 
+ If you still can't get a connection, `use ipfw on the command line <http://apple.stackexchange.com/questions/142778/how-to-open-a-specific-port-in-firewall-os-x-10-9-4>`_ or try using the `WaterRoof GUI <http://www.hanynet.com/waterroof/>`_
+ 
+-----
+Linux
+-----
+
+If you don't already know, you should learn. Start with Google and your OS brand.
+
+
+Network Firewalls
+=================
+
+If you are at home, you should check your modem/router for it's firewall settings. Most likely they are open.
+
+If you are on campus, the ports are blocked network wide. To get them unblocked takes a special request to the IT team, which is neither a fast process, nor guaranteed success. We are looking to make the business case for opening the ports up across the network.
+
+If you use MatLab frequently and plan on using MDCS frequently, then requesting access to these ports is worthwhile. Note that this is done per floor of building, so talk to the head of your department for support.
+
+To route around this issue, `Research Platforms are offering MatLab client VMs on NeCTAR <https://github.com/resbaz/mdcs-setup/wiki/MatLab-client-VMs-in-Nectar-%28%22the-cloud%22%29>`_ which do not have this restriction.
+
+Write your code locally, but when you need to run it, `start MatLab in the cloud <https://github.com/resbaz/mdcs-setup/wiki/MatLab-client-VMs-in-Nectar-%28%22the-cloud%22%29>`_.
