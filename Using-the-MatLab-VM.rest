@@ -20,5 +20,5 @@ ssh -X ubuntu@115.146.85.71
 
 That works fine in linux. If you are on Mac, you can also do the same through the terminal.
 
-If you are on Windows, you will need to use one of two setups, either `Putty/Xming <>`_
-or `MobaXterm Home Edition <>`_, both of which are free. 
+If you are on Windows, you will need to use one of two setups, either `Putty/Xming <https://github.com/resbaz/mdcs-setup/wiki/MatLab-VM-client-via-Putty-Xming>`_
+or `MobaXterm Home Edition <https://github.com/resbaz/mdcs-setup/wiki/MatLab-VM-client-via-MobaXTerm>`_, both of which are free. (*MobaXTerm is the simpler and quicker of the two*)
