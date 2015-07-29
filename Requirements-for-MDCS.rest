@@ -1,0 +1,38 @@
+Requirements and steps to gaining access are split into three parts.
+
+* The first, software, need only be done once. 
+* The second, network requirements will need to be addressed at each place you wish to use MDCS (home, on campus office, off campus office, other). Depending on your needs, this will most likely only happen once per location. 
+* The instructions are what you need to do each time you use MatLab.
+
+
+Software requirements
+---------------------
+
+**MatLab version 2015a** 
+Available for free online. `All University of Melbourne staff, students and researchers have access to a free license <https://its.unimelb.edu.au/help/software/software/licences/matlab>`_. 
+ 
+* You can have more than one version of MatLab installed at any time (ie, both 2014b and 2015a).
+* The University's license allows you to have up to four "instances" - so you can have 2 on your local machine and one in your office and one in the cloud for example.    
+* if you max out your four licenses, you will need to "deactivate" one of your licenses through the MatLab "My Account" site.
+    
+Network requirements
+--------------------
+
+MDCS requires clients have certain ports open for communication with the cluster.  
+
+1. If you would like to use MDCS from home or from somewhere without strict firewall rules, follow `this guide <>`_.
+
+
+2. If you would like to use MDCS while on campus, you *could* request formally to have the required ports open (long, potentially unsuccessful process) OR you can request to use `a virtually hosted MatLab instance <>`_ built by Research Platforms (which is set up with correct software).
+
+
+
+Instructions for use in MatLab
+------------------------------
+
+Once you have the correct software, and the appropriate network conditions met, you can `set up MatLab to use the MDCS via these instructions <https://github.com/resbaz/mdcs-setup/wiki/How-to-set-MatLab-up-for-using-MDCS>`_. 
+
+Start using MDCS
+----------------
+
+If you have ticked all those boxes, here's `how to use MDCS in MatLab <https://github.com/resbaz/mdcs-setup/wiki/Start-using-MDCS>`_.
