@@ -9,7 +9,7 @@ Connecting to the VM, first time login, running MatLab
 Connecting to the VM
 --------------------
 
-When connecting to the VM via Secure Shell (ssh), all VMs come with a default user called ubuntu, which will be associated with your key.
+When connecting to the VM via Secure Shell (ssh), all VMs come with the default user *ubuntu*, which will be associated with your key.
 
 Further, because we are running MatLab through the shell, we need to pass the -X flag during login so that the MatLab "window" is passed across the connection:
 
