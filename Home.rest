@@ -1,3 +1,5 @@
+Would you like to use Matlab Distributed Computing Server? We have 256 cores available for your calculations.
+
 Quick start links: 
     * `The MDCS requirements list <https://github.com/resbaz/mdcs-setup/wiki/Requirements-for-MDCS>`_ (this is more important than you may realise)    
     * `How to configure MatLab to use the University of Melbourne's MDCS <https://github.com/resbaz/mdcs-setup/wiki/How-to-set-MatLab-up-for-using-MDCS>`_
