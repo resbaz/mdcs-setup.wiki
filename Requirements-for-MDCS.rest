@@ -1,7 +1,7 @@
 Requirements and steps to gaining access are split into two parts.
 
 * The first, software, need only be done once. 
-* The second, `network requirements <https://github.com/resbaz/mdcs-setup/wiki/Requirements-for-MDCS:-Networking>`_ will need to be addressed at each place you wish to use MDCS (home, on campus office, off campus office, other). Depending on your needs, this will most likely only happen once per location. 
+* The second, `network requirements <https://github.com/resbaz/mdcs-setup/wiki/Requirements-for-MDCS#network-requirements>`_ will need to be addressed at each place you wish to use MDCS (home, on campus office, off campus office, other). Depending on your needs, this will most likely only happen once per location. 
 
 =====================
 Software requirements
@@ -65,8 +65,8 @@ If you use MatLab frequently and plan on using MDCS frequently, then requesting 
 To route around this issue, `Research Platforms are offering MatLab client VMs on NeCTAR <https://github.com/resbaz/mdcs-setup/wiki/MatLab-client-VMs-in-Nectar-%28%22the-cloud%22%29>`_ which do not have this restriction.
 
 
-==============================
-Instructions for use in MatLab
-==============================
+===========================================
+Instructions for configuring MDCS in MatLab
+===========================================
 
 Once you have the correct software, and the appropriate network conditions met, you can `configure MatLab to use the MDCS via these instructions <https://github.com/resbaz/mdcs-setup/wiki/How-to-set-MatLab-up-for-using-MDCS>`_. 
