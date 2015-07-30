@@ -1,7 +1,7 @@
 Hosts File
 ----------
 
-MatLab communicates using hostname, so you will need to `edit your hosts file <http://www.rackspace.com/knowledge_center/article/how-do-i-modify-my-hosts-file>`_
+MatLab communicates using hostname, so you will need to `edit your hosts file <http://www.rackspace.com/knowledge_center/article/how-do-i-modify-my-hosts-file>`_.
 
 Please add the line:
 
@@ -35,4 +35,4 @@ Finally, from the Parallel menu, select "Parallel preferences", and change the n
 
 .. image:: https://raw.githubusercontent.com/resbaz/mdcs-setup/master/imgs/matlab_parallel_prefs.png
 
-From here you are ready to `start using the MDCS <https://github.com/resbaz/mdcs-setup/wiki/Start-using-MDCS>`_
+From here you are ready to `start using the MDCS <https://github.com/resbaz/mdcs-setup/wiki/Start-using-MDCS>`_.
