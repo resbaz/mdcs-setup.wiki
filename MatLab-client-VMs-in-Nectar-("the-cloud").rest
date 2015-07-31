@@ -7,7 +7,7 @@ Requesting, building and managing a virtually hosted MatLab instance
 
 **Notes:** Done once
 
-1. Request access to MDCS USER NeCTAR project. Once this has been acknowledged as completed, login to the `Nectar dashboard <dashboard.rc.nectar.org.au>`_ .
+1. `Request access to MDCS USER NeCTAR project <https://github.com/resbaz/mdcs-setup/wiki/Getting-access-to-MDCS-USER-NeCTAR-project>`_. Once this has been acknowledged as completed, login to the `Nectar dashboard <dashboard.rc.nectar.org.au>`_ .
 
 2. Choose MDCS_users from top left drop down list called "projects".
 
