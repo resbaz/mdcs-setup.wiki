@@ -7,30 +7,28 @@ Requesting, building and managing a virtually hosted MatLab instance
 
 **Notes:** Done once
 
-1. Request access to MDCS USER NeCTAR project (please email lachlan.simpson@unimelb.edu.au for access)
+1. Request access to MDCS USER NeCTAR project. Once this has been acknowledged as completed, login to the `Nectar dashboard <dashboard.rc.nectar.org.au>`_ .
 
-2. Login to the `NeCTAR Dashboard <https://dashboard.rc.nectar.org.au/project>`_ (this uses your UniMelb login, eg: simpsonl2/reallyhardpassword
+2. Choose MDCS_users from top left drop down list called "projects".
 
-3. Choose MDCS_users from top left drop down list called "projects".
+3. User will need to create a key. Left menu, choose Access and Security.
 
-4. User will need to create a key. Left menu, choose Access and Security.
+4. Choose the second tab, "key pairs". Name the new key something. The page will download a file. For those interested this is a PGP "private" key. It will be a .pem file, you should open it in notepad or wordpad and take a look. For reference, sometimes private keys are called things like id_rsa or id_rsa.key.
 
-5. Choose the second tab, "key pairs". Name the new key something. The page will download a file. For those interested this is a PGP "private" key. It will be a .pem file, you should open it in notepad or wordpad and take a look. For reference, sometimes private keys are called things like id_rsa or id_rsa.key.
+5. Go to the instances in left menu
 
-6. Go to the instances in left menu
+6. "Launch instance" is top right
 
-7. "Launch instance" is top right
+7. Name the instance
 
-8. Name the instance
-
-9. From "Image Name" drop down (last option) choose **mdcs-client-template-deactivated**.
+8. From "Image Name" drop down (last option) choose **mdcs-client-template-deactivated**.
 
     NOTE: You can choose a Flavor if you like. Step 9 will default you to the correct size **m2.small** and exclude sizes that don't fit. If you choose any size bigger than the default, you will need to justify your decision. The space available is currently restricted, thus by choosing something larger than default will prevent others from having the same opportunity - we consider this rude. Your VM will most likely be deleted. This is your only warning.
 
-10. Choose access and Security tab, make sure your key pair is selected
+9. Choose access and Security tab, make sure your key pair is selected
 
-11. On the same tab select **mdcs** security group, keep **default** checked as well.
+10. On the same tab select **mdcs** security group, keep **default** checked as well.
 
-12. Availability Zone, choose Melbourne for best speeds - the MDCS is built explicitly on UMelb hardware for licensing reasons. You can leave this as default, your VM will be built where ever is free - from sunny QLD to <mumble> Tasmania.
+11. Availability Zone, choose Melbourne for best speeds - the MDCS is built explicitly on UMelb hardware for licensing reasons. You can leave this as default, your VM will be built where ever is free - from sunny QLD to <mumble> Tasmania.
 
-13. After 2-5 mins you will get an IP address. Then you can ssh in and `get started <https://github.com/resbaz/mdcs-setup/wiki/Using-the-MatLab-VM>`_.
+12. After 2-5 mins you will get an IP address. Then you can ssh in and `get started <https://github.com/resbaz/mdcs-setup/wiki/Using-the-MatLab-VM>`_.
