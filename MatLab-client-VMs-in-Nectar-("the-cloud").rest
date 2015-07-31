@@ -7,7 +7,7 @@ Requesting, building and managing a virtually hosted MatLab instance
 
 **Notes:** Done once
 
-1. Request access to MDCS USER NeCTAR project (admin to provide. Where do they request access - an email, a phone #?)
+1. Request access to MDCS USER NeCTAR project (please email lachlan.simpson@unimelb.edu.au for access)
 
 2. Login to the `NeCTAR Dashboard <https://dashboard.rc.nectar.org.au/project>`_ (this uses your UniMelb login, eg: simpsonl2/reallyhardpassword
 
