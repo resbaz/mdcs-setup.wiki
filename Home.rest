@@ -1,8 +1,12 @@
 Would you like to use Matlab Distributed Computing Server? We have 256 cores available for your calculations.
 
+Using the MDCS requires a little bit of work on your part, and it may take up to a day before you get full access - from local configuration to setting up VMs if you need, please use the following list of links for help.
+
+
 Quick start links: 
     * `The MDCS *requirements* list <https://github.com/resbaz/mdcs-setup/wiki/Requirements-for-MDCS>`_ (this is more important than you may realise)    
     * `How to **configure MatLab** to use the University of Melbourne's MDCS <https://github.com/resbaz/mdcs-setup/wiki/How-to-set-MatLab-up-for-using-MDCS>`_
     * `How to **use MDCS parallel processing in MatLab** <https://github.com/resbaz/mdcs-setup/wiki/Start-using-MDCS>`_
     * `How to request and set up a MatLab VM **if you are having network issues** <https://github.com/resbaz/mdcs-setup/wiki/MatLab-client-VMs-in-Nectar-%28%22the-cloud%22%29>`_ 
     * `How to use **MatLab on a VM** <https://github.com/resbaz/mdcs-setup/wiki/Using-the-MatLab-VM>`_
+    * `I have lots of data, what am I to do? <https://github.com/resbaz/mdcs-setup/wiki/Disk-Space-for-data>`_
