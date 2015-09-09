@@ -1,3 +1,9 @@
+.. _nectar_matlab_access
+
+========================
+Matlab VM Project Access
+========================
+
 To use the NeCTAR VMs we have set up, we need to link your NeCTAR account to the MDCS User project.
 
 First, login to the `NeCTAR Dashboard <https://dashboard.rc.nectar.org.au/project>`_ (this uses your UniMelb login, eg: simpsonl2/reallyhardpassword )
