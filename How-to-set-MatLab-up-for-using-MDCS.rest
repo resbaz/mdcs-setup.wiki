@@ -14,6 +14,8 @@ MatLab Cluster settings
 
 Download `this MatLab cluster settings file <https://raw.githubusercontent.com/resbaz/mdcs-setup/master/MJSProfile1.settings>`_ (right click, save as).
 
+**OR** (how to do it yourself, gives same result)
+
 On the HOME tab, locate the Parallel drop down menu.
 
 .. image:: https://raw.githubusercontent.com/resbaz/mdcs-setup/master/imgs/matlab_parallel.png
