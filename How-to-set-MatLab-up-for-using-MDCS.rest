@@ -12,7 +12,7 @@ Remember to back up your original hosts file. It shouldn't be necessary, but we 
 MatLab Cluster settings
 -----------------------
 
-Download this MatLab cluster settings file (right click, save as).
+Download this `MatLab cluster settings file <https://raw.githubusercontent.com/resbaz/mdcs-setup/master/MJSProfile1.settings>`_ (right click, save as).
 
 OR (how to do it yourself, gives same result)
 
