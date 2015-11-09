@@ -7,9 +7,9 @@ Disk/Scratch Space
 
 What if you have lots of data - that needs transferring, that is produced, that you would like saved to disk?
 
-We have provisioned a 1.5TB NFS volume that is mounted on the MDCS (and the MatLab VMs). 
+We have provisioned a 20TB NFS volume that is mounted on the MDCS (and the MatLab VMs). 
 
-It is available on the VMs and the cluster in /opt/matlab_scratch (for your scripts/logs), you should be able to scp to the space.
+It is available on the VMs and the cluster in /opt/mdcs_scratch (for your scripts/logs), you should be able to scp to the space.
 
 You should also be able to mount this on your local host for data transfer to the MDCS as well. When requesting access to the MDCS, make sure to ask for details.
 
