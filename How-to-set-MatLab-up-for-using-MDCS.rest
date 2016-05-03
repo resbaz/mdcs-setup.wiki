@@ -5,7 +5,7 @@ MatLab communicates using hostname, so you will need to `edit your hosts file <h
 
 Please add the line:
 
-    (please email lachlan.simpson@unimelb.edu.au for host details)
+    (please email d.tosello@unimelb.edu.au for host details)
 
 Remember to back up your original hosts file. It shouldn't be necessary, but we are careful systems administrators and we always recommend backing up system configuration files before changing them.
 
